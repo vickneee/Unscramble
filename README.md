@@ -15,7 +15,7 @@ In this codelab, I implemented the game functionality using the Android app arch
 Screenshots of the Unscramble App project
 --- 
 
-#### Starter GameScreen
+#### Starter Game Screen
 
 <p align="center">
 <img src="./res/Screenshot_20260305_142358.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
@@ -37,6 +37,12 @@ Screenshots of the Unscramble App project
 
 <p align="center">
 <img src="./res/Screenshot_20260305_194659.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/><img src="./res/Screenshot_20260305_195438.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
+</p>
+
+#### Handle last round of game
+
+<p align="center">
+<img src="./res/Screenshot_20260305_201224.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/><img src="./res/Screenshot_20260305_205711.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
 </p>
 
 
