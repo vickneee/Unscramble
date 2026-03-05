@@ -27,6 +27,12 @@ Screenshots of the Unscramble App project
 <img src="./res/Screenshot_20260305_172141.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/><img src="./res/Screenshot_20260305_181650.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
 </p>
 
+#### Display the wrong guess message
+
+<p align="center">
+<img src="./res/Screenshot_20260305_185547.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
+</p>
+
 
 Pre-requisites
 --------------
