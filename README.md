@@ -33,6 +33,12 @@ Screenshots of the Unscramble App project
 <img src="./res/Screenshot_20260305_185547.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
 </p>
 
+#### Display the count of words and score
+
+<p align="center">
+<img src="./res/Screenshot_20260305_194659.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/><img src="./res/Screenshot_20260305_195438.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
+</p>
+
 
 Pre-requisites
 --------------
