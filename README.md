@@ -6,6 +6,22 @@ word using all the letters in the displayed scrambled word.
 This code demonstrates the Android Architecture component- ViewModel and StateFlow.
 
 
+Introduction
+------------
+
+In this codelab, I implemented the game functionality using the Android app architecture.
+
+
+Screenshots of the Unscramble App project
+--- 
+
+#### Start
+
+<p align="center">
+<img src="./res/Screenshot_20260305_142358.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
+</p>
+
+
 Pre-requisites
 --------------
 * Experience with Kotlin syntax.
