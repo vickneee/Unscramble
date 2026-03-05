@@ -45,6 +45,15 @@ Screenshots of the Unscramble App project
 <img src="./res/Screenshot_20260305_201224.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/><img src="./res/Screenshot_20260305_205711.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
 </p>
 
+#### State in device rotation
+
+<p align="center">
+<img src="./res/Screenshot_20260305_214643.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
+</p>
+
+<p align="center">
+<img src="./res/Screenshot_20260305_214654.png" width="80%" alt="Android Mobile App Screen - Unscramble game screen"/>
+</p>
 
 Pre-requisites
 --------------
