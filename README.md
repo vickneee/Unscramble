@@ -21,6 +21,16 @@ Screenshots of the Unscramble App project
 <img src="./res/Screenshot_20260305_142358.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
 </p>
 
+#### Pass the word to the GameViewModel
+
+<p align="center">
+<img src="./res/Screenshot_20260305_142358.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
+</p>
+
+<p align="center">
+<img src="./res/Screenshot_20260305_172141.png" width="35%" alt="Android Mobile App Screen - Unscramble game screen"/>
+</p>
+
 
 Pre-requisites
 --------------
